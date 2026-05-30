@@ -1,0 +1,202 @@
+[
+  {
+    "question": "Find the remainder when 2^100 is divided by 7.",
+    "answer": "2"
+  },
+  {
+    "question": "How many integers between 1 and 1000 inclusive are divisible by 3 but not by 5?",
+    "answer": "267"
+  },
+  {
+    "question": "If log base 2 of x plus log base 2 of (x-2) equals 3, find x.",
+    "answer": "4"
+  },
+  {
+    "question": "What is the sum of all positive integer divisors of 120?",
+    "answer": "360"
+  },
+  {
+    "question": "Find the number of trailing zeros in 50! (50 factorial).",
+    "answer": "12"
+  },
+  {
+    "question": "In how many ways can 8 people be seated around a circular table?",
+    "answer": "5040"
+  },
+  {
+    "question": "What is the coefficient of x^3 in the expansion of (2x + 3)^5?",
+    "answer": "720"
+  },
+  {
+    "question": "Find the sum of the infinite geometric series: 1 + 1/3 + 1/9 + 1/27 + ...",
+    "answer": "1.5"
+  },
+  {
+    "question": "How many 4-digit numbers have all distinct digits?",
+    "answer": "4536"
+  },
+  {
+    "question": "What is the greatest common divisor of 462 and 1071?",
+    "answer": "21"
+  },
+  {
+    "question": "What is the value of cos(60 degrees) + sin(30 degrees)?",
+    "answer": "1"
+  },
+  {
+    "question": "How many subsets does a set with 10 elements have?",
+    "answer": "1024"
+  },
+  {
+    "question": "If f(x) = x^3 - 6x^2 + 11x - 6, find the sum of the roots.",
+    "answer": "6"
+  },
+  {
+    "question": "What is the area of a triangle with vertices at (0,0), (4,0), and (2,6)?",
+    "answer": "12"
+  },
+  {
+    "question": "Find the number of positive integers less than 100 that are relatively prime to 100.",
+    "answer": "40"
+  },
+  {
+    "question": "What is 15 choose 4?",
+    "answer": "1365"
+  },
+  {
+    "question": "The 20th term of the arithmetic sequence 3, 7, 11, 15, ... is what?",
+    "answer": "79"
+  },
+  {
+    "question": "Find the determinant of the 2x2 matrix [[5, 3], [2, 4]].",
+    "answer": "14"
+  },
+  {
+    "question": "How many distinct permutations of the letters in MISSISSIPPI are there?",
+    "answer": "34650"
+  },
+  {
+    "question": "What is the sum of the first 30 positive integers?",
+    "answer": "465"
+  },
+  {
+    "question": "Find the modular inverse of 7 modulo 11. That is, find x such that 7x \u2261 1 (mod 11).",
+    "answer": "8"
+  },
+  {
+    "question": "If a regular polygon has interior angles of 156 degrees each, how many sides does it have?",
+    "answer": "15"
+  },
+  {
+    "question": "What is the least common multiple of 18, 24, and 36?",
+    "answer": "72"
+  },
+  {
+    "question": "Find the sum of the squares of the first 10 positive integers.",
+    "answer": "385"
+  },
+  {
+    "question": "How many ways can you distribute 10 identical balls into 3 distinct boxes?",
+    "answer": "66"
+  },
+  {
+    "question": "What is the value of the continued fraction 1 + 1/(1 + 1/(1 + ...))? Express as (1+sqrt(5))/2 and give the value rounded to 3 decimal places.",
+    "answer": "1.618"
+  },
+  {
+    "question": "Find the number of integers from 1 to 200 that are divisible by 2 or 3.",
+    "answer": "133"
+  },
+  {
+    "question": "If 3^x = 7, what is 3^(2x+1)?",
+    "answer": "147"
+  },
+  {
+    "question": "What is the radius of the circumscribed circle of a triangle with sides 3, 4, and 5?",
+    "answer": "2.5"
+  },
+  {
+    "question": "How many zeroes does the polynomial x^4 - 5x^2 + 4 have?",
+    "answer": "4"
+  },
+  {
+    "question": "Find the sum: 1/1*2 + 1/2*3 + 1/3*4 + ... + 1/99*100. Express as a fraction a/b in lowest terms. What is a+b?",
+    "answer": "199"
+  },
+  {
+    "question": "What is the maximum value of 3sin(x) + 4cos(x)?",
+    "answer": "5"
+  },
+  {
+    "question": "In how many ways can 5 distinct books be arranged on a shelf if 2 specific books must be next to each other?",
+    "answer": "48"
+  },
+  {
+    "question": "What is the digit in the units place of 7^2023?",
+    "answer": "3"
+  },
+  {
+    "question": "Find the number of lattice points (integer coordinate points) strictly inside the circle x^2 + y^2 = 25.",
+    "answer": "69"
+  },
+  {
+    "question": "If the roots of x^2 + bx + c = 0 are 3 and -5, what is b+c?",
+    "answer": "-13"
+  },
+  {
+    "question": "What is the probability of getting exactly 3 heads in 5 fair coin tosses? Express as a/b in lowest terms. What is a+b?",
+    "answer": "21"
+  },
+  {
+    "question": "Find the distance between the parallel lines 3x + 4y = 10 and 3x + 4y = 25.",
+    "answer": "3"
+  },
+  {
+    "question": "How many 3-element subsets of {1,2,3,4,5,6,7,8} have the property that no two elements are consecutive?",
+    "answer": "20"
+  },
+  {
+    "question": "What is the sum of all two-digit prime numbers less than 30?",
+    "answer": "112"
+  },
+  {
+    "question": "Find the value of i^1 + i^2 + i^3 + ... + i^100, where i is the imaginary unit.",
+    "answer": "0"
+  },
+  {
+    "question": "A regular hexagon has side length 6. What is its area? Express in the form a*sqrt(3). What is a?",
+    "answer": "54"
+  },
+  {
+    "question": "How many distinct triangles can be formed by connecting vertices of a regular octagon?",
+    "answer": "56"
+  },
+  {
+    "question": "If f(x) = 2x + 3 and g(x) = x^2 - 1, what is f(g(4))?",
+    "answer": "33"
+  },
+  {
+    "question": "What is the smallest positive integer n such that n! is divisible by 10^3?",
+    "answer": "15"
+  },
+  {
+    "question": "Find the sum of all values of x that satisfy |2x - 5| = 11.",
+    "answer": "5"
+  },
+  {
+    "question": "How many diagonals does a convex polygon with 12 sides have?",
+    "answer": "54"
+  },
+  {
+    "question": "If sin(theta) = 3/5 and theta is in the first quadrant, what is tan(2*theta)? Express as a fraction a/b in lowest terms. What is |a|+|b|?",
+    "answer": "31"
+  },
+  {
+    "question": "Find the number of positive integer solutions to x + y + z = 12.",
+    "answer": "55"
+  },
+  {
+    "question": "What is the last two digits of 3^200? That is, find 3^200 mod 100.",
+    "answer": "1"
+  }
+]
